@@ -86,11 +86,11 @@
       "platformAutomerge": true
     },
     {
-      "description": "Auto-merge patch-level updates for Helm charts managed via Terraform: native helm_release resources (cert-manager, cilium, argo-cd itself, openebs, etc) plus the custom.regex-tracked authentik chart_version, matched by shared depType helm_release. Everything else Terraform tracks (providers, required_version, modules, the postgres_image_tag docker tag) is deliberately excluded and stays manual.",
+      "description": "[ENABLE IF YOU WANNA AUTOMATE TERRAFORM APPLY] Auto-merge patch-level updates for Helm charts managed via Terraform: native helm_release resources (cert-manager, cilium, argo-cd itself, openebs, etc) plus the custom.regex-tracked authentik chart_version, matched by shared depType helm_release. Everything else Terraform tracks (providers, required_version, modules, the postgres_image_tag docker tag) is deliberately excluded and stays manual.",
       "matchManagers": ["terraform", "custom.regex"],
       "matchDepTypes": ["helm_release"],
       "matchUpdateTypes": ["patch"],
-      "automerge": true,
+      "automerge": false,
       "automergeType": "pr",
       "platformAutomerge": true
     },
