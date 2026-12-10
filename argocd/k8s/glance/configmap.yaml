@@ -20,8 +20,12 @@ data:
                 timezones:
                   - timezone: Africa/Cairo
                     label: Cairo
-                  - timezone: Asia/Dubai
-                    label: Dubai (UAE)
+                  - timezone: Asia/Riyadh
+                    label: Saudi Arabia
+                  - timezone: Europe/London
+                    label: UK
+                  - timezone: Europe/Berlin
+                    label: Germany / Netherlands / Sweden
 
               - type: markets
                 title: Currency Watch
